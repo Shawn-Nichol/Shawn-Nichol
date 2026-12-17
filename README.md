@@ -7,7 +7,7 @@
 <!--                           Text Animation                    -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=700&lines=%F0%9F%8E%93+B.S.+Cybersecurity+%26+Information+Assurance+%7C+WGU+%2727;%F0%9F%93%9C+CCSP+%7C+SSCP+%7C+CySA%2B+%7C+BTL1+%7C+Security%2B+%7C+Network%2B;%F0%9F%94%8D+Threat+Detection+%7C+Incident+Response+%7C+Threat+Hunting;%E2%9A%99%EF%B8%8F+Automating+Security+Ops+with+PowerShell+%26+Python" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=700&lines=%F0%9F%8E%93+B.S.+Cybersecurity+%26+Information+Assurance+%7C+WGU+%2727;%F0%9F%93%9C+SSCP+%7C+CySA%2B+%7C+BTL1+%7C+Security%2B+%7C+Network%2B+%7C+A%2B;%F0%9F%94%8D+Threat+Detection+%7C+Incident+Response+%7C+Threat+Hunting;%E2%9A%99%EF%B8%8F+Automating+Security+Ops+with+PowerShell+%26+Python" alt="Typing SVG" /></a>
 </div>
 
 <br>
@@ -40,7 +40,8 @@ NAME        : Shawn Nichol
 TARGET_ROLE : SOC Analyst (Tier 1–2) · Incident Response · Threat Hunting
 LOCATION    : Calgary, AB — open to Calgary or remote (Canada)
 EDUCATION   : B.S. Cybersecurity & Information Assurance — WGU (expected Mar 2027)
-CERTS       : CCSP · SSCP · CySA+ · BTL1 · Security+ · Network+ · A+ · Data+ · Project+ · ITIL 4 · LPI Linux Essentials
+CERTS       : SSCP · CySA+ · BTL1 · Security+ · Network+ · A+ · Data+ · Project+ · ITIL 4 · LPI Linux Essentials
+              CCSP exam passed (Nov 2026), ISC2 endorsement in progress
 EXPERIENCE  : 16 years in IT & infrastructure supporting 24/7 production environments
               Endpoint security · Patch management · Active Directory · Liaison to cybersecurity & risk teams
 MISSION     : Mend & Defend.
@@ -148,7 +149,7 @@ When a wireless clock transmitter kept applying outdated daylight-saving rules, 
 <h3 align="center">🔐 ISC²</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ISC2%20CCSP-CERTIFIED-2ecc71?style=for-the-badge&logo=none&labelColor=2e2e2e" />
+  <img src="https://img.shields.io/badge/ISC2%20CCSP-EXAM%20PASSED-f1c40f?style=for-the-badge&logo=none&labelColor=2e2e2e" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/ISC2%20SSCP-CERTIFIED-2ecc71?style=for-the-badge&logo=none&labelColor=2e2e2e" />
 </p>
@@ -328,7 +329,7 @@ Hands-on blue team training with top-percentile performance in threat detection,
 
 2026_BUILD_THE_LAB:                           # ✅
   - CompTIA Data+ (Sep) · Cisco AI Defense Workshop (Sep)
-  - ISC2 CCSP (Nov)
+  - ISC2 CCSP exam passed (Nov)
   - Home lab Phase 01: Proxmox foundation & fault investigation
   - Home lab Phase 02: OPNsense segmentation, tests T01–T09 passed with log evidence
   - Wireless clock investigation: Wireshark/nmap recon, hardened NTP/DNS server
@@ -337,6 +338,7 @@ Hands-on blue team training with top-percentile performance in threat detection,
 Q1_2027_FINISH_LINE:                          # 🔄 Jan – Mar 2027
   - B.S. Cybersecurity & Information Assurance (final courses, graduate Mar 2027)
   - CompTIA PenTest+ (degree requirement; know how the attacker thinks)
+  - ISC2 CCSP endorsement application
   - Home lab Phase 03: Active Directory, Windows/Linux endpoints, Sysmon
   - Home lab Phase 04: Wazuh SIEM and agent deployment
   - Wireless clock Stage 06: 24-hour observation and final write-up
