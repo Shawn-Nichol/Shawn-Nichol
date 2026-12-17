@@ -139,6 +139,16 @@ When a wireless clock transmitter kept applying outdated daylight-saving rules, 
 
 <br/>
 
+### 📂 `MORE FROM MY GITHUB`
+
+| Repository | What it shows | Skills |
+|---|---|---|
+| [**TryHackMe Notes**](https://github.com/Shawn-Nichol/TryHackMe) | Write-ups from the SOC Level 1 and Cyber Defense paths: phishing analysis, network forensics, endpoint investigation, AD enumeration and vulnerability scanning | `Redline` `Velociraptor` `NetworkMiner` `Autopsy` `OpenVAS` |
+| [**Manage Accounts in Active Directory**](https://github.com/Shawn-Nichol/Pluralsight-Manage-Accounts-in-Active-Directory) | Identity lab on Windows Server 2022: OU design, user and group provisioning with PowerShell, and delegated administration built on least privilege | `Active Directory` `PowerShell` `RBAC` `Least Privilege` |
+| [**Cybersecurity Projects (2024, archived)**](https://github.com/Shawn-Nichol/Cybersecurity-Projects) | My first home lab: Wazuh SIEM with file integrity monitoring, OpenVAS and Nessus vulnerability scanning, and Pi-hole DNS filtering. The current home lab replaces it | `Wazuh` `FIM` `OpenVAS` `Nessus` `Pi-hole` |
+
+<br/>
+
 <!-- ═══════════════════════════════════════════════════════════ -->
 <!--                         Certification                       -->
 <!-- ═══════════════════════════════════════════════════════════ -->
