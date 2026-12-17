@@ -124,14 +124,14 @@ When a wireless clock transmitter kept applying outdated daylight-saving rules, 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ `ENDPOINT AUTOMATION TOOLKIT`
-**⚡ PowerShell tools for asset visibility and secure software deployment**
+### 🗂️ `POWERSHELL ASSET INVENTORY`
+**⚡ Remote asset and software discovery across Windows environments**
 
-**[Asset Inventory](https://github.com/Shawn-Nichol/PowerShell-Asset-Inventory):** remotely audits Windows systems over WinRM/CIM for installed software, versions, licensing and hardware, exported to CSV. You can't protect what you can't see.
+Scans workstations and servers over WinRM/CIM and builds a one-row-per-application CSV: installed software and versions, licensing and dongle IDs, hardware and virtualization type, network details and service accounts. It also checks each system's online and WinRM status before scanning. Asset visibility is where vulnerability management and incident scoping start: you can't protect what you can't see.
 
-**[TeamViewer Upgrade](https://github.com/Shawn-Nichol/PowerShell-TeamViewer-Upgrade):** a module that verifies the installer's signature, fully removes old versions, and redeploys silently, with config secrets kept out of the repo and protected with Windows DPAPI.
+`PowerShell` `WinRM` `CIM/WMI` `Registry` `Asset Management` `CSV Reporting`
 
-`PowerShell` `WinRM` `CIM/WMI` `Code Signing` `DPAPI` `Asset Management`
+[![View Repository](https://img.shields.io/badge/▶%20VIEW%20REPOSITORY-0078D4?style=for-the-badge&logoColor=white)](https://github.com/Shawn-Nichol/PowerShell-Asset-Inventory)
 
 </td>
 </tr>
@@ -144,6 +144,7 @@ When a wireless clock transmitter kept applying outdated daylight-saving rules, 
 | Repository | What it shows | Skills |
 |---|---|---|
 | [**TryHackMe Notes**](https://github.com/Shawn-Nichol/TryHackMe) | Write-ups from the SOC Level 1 and Cyber Defense paths: phishing analysis, network forensics, endpoint investigation, AD enumeration and vulnerability scanning | `Redline` `Velociraptor` `NetworkMiner` `Autopsy` `OpenVAS` |
+| [**PowerShell TeamViewer Upgrade**](https://github.com/Shawn-Nichol/PowerShell-TeamViewer-Upgrade) | PowerShell module that checks the installer's signature, fully removes old versions and redeploys silently, with config secrets kept out of the repo and protected with Windows DPAPI | `PowerShell` `Code Signing` `DPAPI` `Deployment` |
 | [**Manage Accounts in Active Directory**](https://github.com/Shawn-Nichol/Pluralsight-Manage-Accounts-in-Active-Directory) | Identity lab on Windows Server 2022: OU design, user and group provisioning with PowerShell, and delegated administration built on least privilege | `Active Directory` `PowerShell` `RBAC` `Least Privilege` |
 | [**Cybersecurity Projects (2024, archived)**](https://github.com/Shawn-Nichol/Cybersecurity-Projects) | My first home lab: Wazuh SIEM with file integrity monitoring, OpenVAS and Nessus vulnerability scanning, and Pi-hole DNS filtering. The current home lab replaces it | `Wazuh` `FIM` `OpenVAS` `Nessus` `Pi-hole` |
 
