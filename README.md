@@ -334,6 +334,7 @@ Hands-on blue team training with top-percentile performance in threat detection,
   - LPI Linux Essentials (Nov)
 
 2026_BUILD_THE_LAB:                           # ✅
+  - ISC2 SSCP (May)
   - CompTIA Data+ (Sep) · Cisco AI Defense Workshop (Sep)
   - ISC2 CCSP exam passed (Nov)
   - Home lab Phase 01: Proxmox foundation & fault investigation
