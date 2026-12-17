@@ -313,7 +313,12 @@ Hands-on blue team training with top-percentile performance in threat detection,
 ```yaml
 # ✅ done   🔄 in progress   🎯 planned
 
-2023_FIRST_STEPS:                             # ✅
+2022_IT_FOUNDATIONS:                          # ✅
+  - CompTIA A+ (Aug)
+  - CompTIA Network+ (Dec)
+
+2023_SECURITY_FUNDAMENTALS:                   # ✅
+  - CompTIA Security+ (May)
   - TryHackMe Cyber Defense path (Oct)
 
 2024_BLUE_TEAM_CORE:                          # ✅
