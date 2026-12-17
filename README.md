@@ -139,17 +139,6 @@ Scans workstations and servers over WinRM/CIM and builds a one-row-per-applicati
 
 <br/>
 
-### 📂 `MORE FROM MY GITHUB`
-
-| Repository | What it shows | Skills |
-|---|---|---|
-| [**TryHackMe Notes**](https://github.com/Shawn-Nichol/TryHackMe) | Write-ups from the SOC Level 1 and Cyber Defense paths: phishing analysis, network forensics, endpoint investigation, AD enumeration and vulnerability scanning | `Redline` `Velociraptor` `NetworkMiner` `Autopsy` `OpenVAS` |
-| [**PowerShell TeamViewer Upgrade**](https://github.com/Shawn-Nichol/PowerShell-TeamViewer-Upgrade) | PowerShell module that checks the installer's signature, fully removes old versions and redeploys silently, with config secrets kept out of the repo and protected with Windows DPAPI | `PowerShell` `Code Signing` `DPAPI` `Deployment` |
-| [**Manage Accounts in Active Directory**](https://github.com/Shawn-Nichol/Pluralsight-Manage-Accounts-in-Active-Directory) | Identity lab on Windows Server 2022: OU design, user and group provisioning with PowerShell, and delegated administration built on least privilege | `Active Directory` `PowerShell` `RBAC` `Least Privilege` |
-| [**Cybersecurity Projects (2024, archived)**](https://github.com/Shawn-Nichol/Cybersecurity-Projects) | My first home lab: Wazuh SIEM with file integrity monitoring, OpenVAS and Nessus vulnerability scanning, and Pi-hole DNS filtering. The current home lab replaces it | `Wazuh` `FIM` `OpenVAS` `Nessus` `Pi-hole` |
-
-<br/>
-
 <!-- ═══════════════════════════════════════════════════════════ -->
 <!--                         Certification                       -->
 <!-- ═══════════════════════════════════════════════════════════ -->
@@ -170,13 +159,13 @@ Scans workstations and servers over WinRM/CIM and builds a one-row-per-applicati
 <h3 align="center">🛡️ CompTIA</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CySA+-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
+  <img src="https://img.shields.io/badge/CySA%2B-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/SECURITY+-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
+  <img src="https://img.shields.io/badge/SECURITY%2B-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/NETWORK+-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
+  <img src="https://img.shields.io/badge/NETWORK%2B-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Data+-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
+  <img src="https://img.shields.io/badge/DATA%2B-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/A%2B-CERTIFIED-red?style=for-the-badge&logo=none&labelColor=2e2e2e" />
   &nbsp;&nbsp;&nbsp;&nbsp;
