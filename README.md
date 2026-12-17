@@ -319,6 +319,7 @@ Hands-on blue team training with top-percentile performance in threat detection,
 
 2023_SECURITY_FUNDAMENTALS:                   # ✅
   - CompTIA Security+ (May)
+  - TryHackMe SOC Level 1 (Sep)
   - TryHackMe Cyber Defense path (Oct)
 
 2024_BLUE_TEAM_CORE:                          # ✅
