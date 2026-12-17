@@ -119,6 +119,8 @@ When a wireless clock transmitter kept applying outdated daylight-saving rules, 
 
 `Wireshark` `Nmap` `NTP` `chrony` `dnsmasq` `ufw` `Network Segmentation`
 
+<img src="./pictures/Wireless%20Clock%20Thumbnail.png" alt="Wireless Clock Time Recovery" width="100%"/>
+
 [![View Repository](https://img.shields.io/badge/▶%20VIEW%20REPOSITORY-0078D4?style=for-the-badge&logoColor=white)](https://github.com/Shawn-Nichol/Wireless-Clock-Time-Recovery)
 
 </td>
@@ -130,6 +132,8 @@ When a wireless clock transmitter kept applying outdated daylight-saving rules, 
 Scans workstations and servers over WinRM/CIM and builds a one-row-per-application CSV: installed software and versions, licensing and dongle IDs, hardware and virtualization type, network details and service accounts. It also checks each system's online and WinRM status before scanning. Asset visibility is where vulnerability management and incident scoping start: you can't protect what you can't see.
 
 `PowerShell` `WinRM` `CIM/WMI` `Registry` `Asset Management` `CSV Reporting`
+
+<img src="./pictures/Asset%20Inventory%20Thumbnail.png" alt="PowerShell Asset Inventory" width="100%"/>
 
 [![View Repository](https://img.shields.io/badge/▶%20VIEW%20REPOSITORY-0078D4?style=for-the-badge&logoColor=white)](https://github.com/Shawn-Nichol/PowerShell-Asset-Inventory)
 
