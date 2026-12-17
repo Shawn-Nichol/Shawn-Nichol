@@ -74,6 +74,8 @@ Four isolated zones (management, attacker, victim, SIEM) with every inter-zone c
 
 `Proxmox VE` `OPNsense` `Wazuh` `Active Directory` `Sysmon` `MITRE ATT&CK` `Sigma`
 
+<img src="./pictures/Home%20Lab%20Thumbnail.png" alt="Cybersecurity Home Lab: SOC detection and response" width="100%"/>
+
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shawn-Nichol/Cybersecurity-Homelab)
 
 <br>
