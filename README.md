@@ -312,15 +312,23 @@ Hands-on blue team training with top-percentile performance in threat detection,
 ```yaml
 # ✅ done   🔄 in progress   🎯 planned
 
-FOUNDATION:                                   # ✅ blue team fundamentals
-  - CySA+ · SSCP · Security+ · Network+ · BTL1
-  - TryHackMe SOC Level 1 & Cyber Defense paths
-  - MITRE ATT&CK training (Navigator, Operationalizing ATT&CK v13)
-  - BTL1 capstone: phishing-to-C2 breach investigation
+2023_FIRST_STEPS:                             # ✅
+  - TryHackMe Cyber Defense path (Oct)
 
-2026_BUILD_THE_LAB:                           # ✅ completed this year
-  - CompTIA Data+ (Sep 2026)
-  - ISC2 CCSP (Nov 2026)
+2024_BLUE_TEAM_CORE:                          # ✅
+  - MITRE ATT&CK: Navigator + Operationalizing ATT&CK v13 (AttackIQ, Jan)
+  - Security Blue Team BTL1 (Mar): phishing-to-C2 breach investigation capstone
+  - CompTIA CySA+ (Jun)
+  - Started B.S. Cybersecurity & Information Assurance at WGU (Oct)
+
+2025_BROADEN_THE_BASE:                        # ✅
+  - ITIL 4 Foundation (Mar)
+  - CompTIA Project+ (Sep)
+  - LPI Linux Essentials (Nov)
+
+2026_BUILD_THE_LAB:                           # ✅
+  - CompTIA Data+ (Sep) · Cisco AI Defense Workshop (Sep)
+  - ISC2 CCSP (Nov)
   - Home lab Phase 01: Proxmox foundation & fault investigation
   - Home lab Phase 02: OPNsense segmentation, tests T01–T09 passed with log evidence
   - Wireless clock investigation: Wireshark/nmap recon, hardened NTP/DNS server
