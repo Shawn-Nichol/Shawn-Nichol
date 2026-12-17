@@ -36,16 +36,17 @@
 </p>
 
 ```yaml
-NAME        : Shawn Nichol
 TARGET_ROLE : SOC Analyst (Tier 1–2) · Incident Response · Threat Hunting
 LOCATION    : Calgary, AB — open to Calgary or remote (Canada)
+AVAILABLE   : April 2027
 EDUCATION   : B.S. Cybersecurity & Information Assurance — WGU (expected Mar 2027)
-CERTS       : SSCP · CySA+ · BTL1 · Security+ · Network+ · A+ · Data+ · Project+ · ITIL 4 · LPI Linux Essentials
+CERTS       : SSCP · CySA+ · BTL1 · Security+
               CCSP exam passed (Nov 2026), ISC2 endorsement in progress
+              + 6 more in the badges below
 EXPERIENCE  : 16 years in IT & infrastructure supporting 24/7 production environments
               Endpoint security · Patch management · Active Directory · Liaison to cybersecurity & risk teams
-MISSION     : Mend & Defend.
-FOCUS       : Threat Detection · Log Analysis · Incident Response · SIEM Investigations · Automation
+FOCUS       : Threat Detection · Log Analysis · SIEM Investigations · Automation
+CURRENTLY   : Home lab Phase 03 — Active Directory, Sysmon → Wazuh SIEM
 PLATFORMS   : TryHackMe (peak Top 1%) · Blue Team Labs Online (peak Top 3%) · LetsDefend
 ```
 
